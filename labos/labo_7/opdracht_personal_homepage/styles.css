@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f3e9;
+    color: #333333;
+    margin: 0;
+}
+
+main > header {
+    background-color: #294936;
+    color: white;
+    padding: 35px;
+    text-align: center;
+}
+
+main {
+    width: 85%;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-left: 5px solid #668b55;
+}
+
+h2 {
+    color: #294936;
+}
+
+li {
+    margin: 12px;
+}
+
+img {
+    border-radius: 10px;
+}
+
+a {
+    color: #4b7b3c;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #294936;
+    text-decoration: underline;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #294936;
+    color: white;
+}
+
+td, th {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #cccccc;
+}
+
+
+.vrienden th {
+    background-color: #174a7e;
+    color: white;
+    text-align: left;
+}
+
+.vrienden td {
+    text-align: left;
+}
+
+
+.alt td {
+    background-color: #e5eef7;
+}
+
+
+td.onbekend {
+    background-color: red;
+    color: white;
+}
+
+
+footer {
+    background-color: #294936;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
