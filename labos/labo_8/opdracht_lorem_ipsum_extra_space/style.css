@@ -1,0 +1,10 @@
+section {
+    float: left;
+    border: 1px solid black;
+    width: 50%;
+    box-sizing: border-box;
+}
+
+section p {
+    padding: 10px;
+}
