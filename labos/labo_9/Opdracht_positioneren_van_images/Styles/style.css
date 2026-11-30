@@ -1,0 +1,22 @@
+body {
+    font-size: 1.25em;
+}
+
+article {
+    border: 2px solid gray;
+    padding: 10px;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+
+
+article:nth-child(odd) img {
+    float: left;
+    margin-right: 10px;
+}
+
+article:nth-child(even) img {
+    float: right;
+    margin-left: 10px;
+}
