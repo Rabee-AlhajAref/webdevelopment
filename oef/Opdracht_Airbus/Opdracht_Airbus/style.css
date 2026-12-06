@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    width: 95%;
+    margin: auto;
+}
+.top{
+    height:200px;
+    background-image: url(images/bgsky3.jpg);
+    text-align: center;
+    color: darkblue;
+}
+
+.top h1 {
+    font-size: 300%;
+    font-style: italic;
+    font-weight: bold;
+}
+.top h2 {
+   font-size: 240%;
+    font-weight: bold;
+
+}
