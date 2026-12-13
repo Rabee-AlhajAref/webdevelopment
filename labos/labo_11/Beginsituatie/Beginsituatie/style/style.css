@@ -1,0 +1,67 @@
+/* items */
+div div {
+    color: white;
+    font-size: 20px;
+    padding: 20px;
+    text-align: center;
+    font-size: 3em;
+}
+
+/* specific item styles */
+
+.item-1 {
+    background: #b03532;
+}
+.item-2 {
+    background: #33a8a5;
+}
+.item-3 {
+    background: #30997a;
+}
+.item-4 {
+    background: #6a478f;
+}
+.item-5 {
+    background: #da6f2b;
+}
+.item-6 {
+    background: #3d8bb1;
+}
+.item-7 {
+    background: #e03f3f;
+}
+.item-8 {
+    background: #59a627;
+}
+.item-9 {
+    background: #4464a1;
+}
+
+body > div {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px;
+}
+
+@media screen and (max-width: 759px) {
+    body > div {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "negen twee"
+            "vier vijf"
+            "zeven acht"
+            "drie drie";
+    }
+
+    .item-1, .item-6 {
+        display: none;
+    }
+
+    .item-2 { grid-area: twee; }
+    .item-3 { grid-area: drie; }
+    .item-4 { grid-area: vier; }
+    .item-5 { grid-area: vijf; }
+    .item-7 { grid-area: zeven; }
+    .item-8 { grid-area: acht; }
+    .item-9 { grid-area: negen; }
+}

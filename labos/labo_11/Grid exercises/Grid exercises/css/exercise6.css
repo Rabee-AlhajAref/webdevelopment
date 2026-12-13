@@ -1,0 +1,55 @@
+main {
+    display: grid;
+    gap: 10px;
+    grid-template-areas:
+        "twee"
+        "een"
+        "drie"
+        "vier";
+}
+
+.block {
+    padding: 20px;
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+    text-align: center;
+}
+
+.block1 {
+    grid-area: een;
+    background-color: #b83260;
+}
+.block2 {
+    grid-area: twee;
+    background-color: #6e5fa0;
+}
+.block3 {
+    grid-area: drie;
+    background-color: #7f93c8;
+}
+.block4 {
+    grid-area: vier;
+    background-color: #9fd3d8;
+}
+
+@media screen and (min-width: 772px) {
+    main {
+        grid-template-areas:
+            "een"
+            "drie"
+            "twee"
+            "vier";
+    }
+}
+
+@media screen and (min-width: 992px) {
+    main {
+        grid-template-columns: 1fr 2fr;
+        grid-template-areas:
+            "een een"
+            "twee twee"
+            "drie vier";
+    }
+}
+
